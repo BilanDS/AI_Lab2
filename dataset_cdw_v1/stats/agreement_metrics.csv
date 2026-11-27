@@ -1,0 +1,6 @@
+class,pixels_pass1,pixels_pass2,IoU,Dice_F1
+mineral_waste,489978,564360,0.5254,0.6889
+wood,141283,90104,0.2688,0.4238
+metal,133628,107127,0.3152,0.4793
+mixed_waste,469649,839852,0.2528,0.4035
+machinery_containers,2201,43508,0.0376,0.0725

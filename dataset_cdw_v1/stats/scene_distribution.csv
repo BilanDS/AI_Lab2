@@ -1,0 +1,6 @@
+scene_id,tiles_count,polygons_count,train_tiles,val_tiles,test_tiles
+scene_01,30,153,21,4,5
+scene_02,30,158,22,5,3
+scene_03,30,114,23,2,5
+scene_04,30,184,22,5,3
+scene_05,30,97,17,6,7

@@ -1,0 +1,6 @@
+class,polygons_count,polygons_share_%,images_with_class,total_area_px,mean_area_px,median_area_px,uncertain_count
+mineral_waste,310,43.91,94,2193500.0,7075.8,1377.2,7
+wood,127,17.99,44,445957.0,3511.5,1185.0,0
+metal,48,6.8,32,527851.5,10996.9,3862.2,4
+mixed_waste,215,30.45,80,2566060.5,11935.2,1928.0,0
+machinery_containers,6,0.85,5,18291.0,3048.5,1800.2,0

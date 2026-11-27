@@ -1,0 +1,73 @@
+{
+  "version": "5.5.0",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "mineral_waste",
+      "points": [
+        [
+          204.0,
+          89.0
+        ],
+        [
+          196.0,
+          89.0
+        ],
+        [
+          196.0,
+          104.0
+        ],
+        [
+          194.0,
+          106.0
+        ],
+        [
+          181.0,
+          107.0
+        ],
+        [
+          179.0,
+          109.0
+        ],
+        [
+          179.0,
+          115.0
+        ],
+        [
+          186.0,
+          122.0
+        ],
+        [
+          204.0,
+          121.0
+        ],
+        [
+          208.0,
+          115.0
+        ],
+        [
+          216.0,
+          113.0
+        ],
+        [
+          216.0,
+          107.0
+        ],
+        [
+          210.0,
+          104.0
+        ]
+      ],
+      "group_id": null,
+      "description": "uncertain=false",
+      "shape_type": "polygon",
+      "flags": {
+        "uncertain": false
+      }
+    }
+  ],
+  "imagePath": "scene_04_t160.png",
+  "imageData": null,
+  "imageHeight": 512,
+  "imageWidth": 512
+}

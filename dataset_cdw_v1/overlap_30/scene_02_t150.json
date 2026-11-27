@@ -1,0 +1,253 @@
+{
+  "version": "5.5.0",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "mixed_waste",
+      "points": [
+        [
+          284.0,
+          425.0
+        ],
+        [
+          165.0,
+          419.0
+        ],
+        [
+          0.0,
+          457.0
+        ],
+        [
+          0.0,
+          472.0
+        ],
+        [
+          123.0,
+          443.0
+        ],
+        [
+          146.0,
+          458.0
+        ],
+        [
+          140.0,
+          439.0
+        ],
+        [
+          196.0,
+          428.0
+        ],
+        [
+          258.0,
+          440.0
+        ]
+      ],
+      "group_id": null,
+      "description": "uncertain=false",
+      "shape_type": "polygon",
+      "flags": {
+        "uncertain": false
+      }
+    },
+    {
+      "label": "metal",
+      "points": [
+        [
+          464.0,
+          405.0
+        ],
+        [
+          431.0,
+          410.0
+        ],
+        [
+          396.0,
+          433.0
+        ],
+        [
+          357.0,
+          481.0
+        ],
+        [
+          345.0,
+          511.0
+        ],
+        [
+          356.0,
+          511.0
+        ],
+        [
+          378.0,
+          467.0
+        ],
+        [
+          396.0,
+          477.0
+        ],
+        [
+          398.0,
+          511.0
+        ],
+        [
+          450.0,
+          511.0
+        ],
+        [
+          468.0,
+          462.0
+        ],
+        [
+          448.0,
+          448.0
+        ],
+        [
+          439.0,
+          450.0
+        ],
+        [
+          438.0,
+          467.0
+        ],
+        [
+          416.0,
+          471.0
+        ],
+        [
+          419.0,
+          437.0
+        ],
+        [
+          443.0,
+          434.0
+        ]
+      ],
+      "group_id": null,
+      "description": "uncertain=false",
+      "shape_type": "polygon",
+      "flags": {
+        "uncertain": false
+      }
+    },
+    {
+      "label": "mixed_waste",
+      "points": [
+        [
+          380.0,
+          390.0
+        ],
+        [
+          341.0,
+          395.0
+        ],
+        [
+          323.0,
+          407.0
+        ],
+        [
+          297.0,
+          414.0
+        ],
+        [
+          297.0,
+          420.0
+        ],
+        [
+          319.0,
+          417.0
+        ],
+        [
+          334.0,
+          406.0
+        ],
+        [
+          380.0,
+          396.0
+        ]
+      ],
+      "group_id": null,
+      "description": "uncertain=false",
+      "shape_type": "polygon",
+      "flags": {
+        "uncertain": false
+      }
+    },
+    {
+      "label": "mixed_waste",
+      "points": [
+        [
+          0.0,
+          248.0
+        ],
+        [
+          300.0,
+          200.0
+        ],
+        [
+          511.0,
+          337.0
+        ],
+        [
+          307.0,
+          186.0
+        ],
+        [
+          271.0,
+          0.0
+        ],
+        [
+          290.0,
+          184.0
+        ],
+        [
+          151.0,
+          215.0
+        ],
+        [
+          125.0,
+          158.0
+        ],
+        [
+          137.0,
+          219.0
+        ]
+      ],
+      "group_id": null,
+      "description": "uncertain=false",
+      "shape_type": "polygon",
+      "flags": {
+        "uncertain": false
+      }
+    },
+    {
+      "label": "mixed_waste",
+      "points": [
+        [
+          95.0,
+          0.0
+        ],
+        [
+          123.0,
+          142.0
+        ],
+        [
+          133.0,
+          143.0
+        ],
+        [
+          108.0,
+          0.0
+        ]
+      ],
+      "group_id": null,
+      "description": "uncertain=false",
+      "shape_type": "polygon",
+      "flags": {
+        "uncertain": false
+      }
+    }
+  ],
+  "imagePath": "scene_02_t150.png",
+  "imageData": null,
+  "imageHeight": 512,
+  "imageWidth": 512
+}

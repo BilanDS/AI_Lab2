@@ -1,0 +1,73 @@
+{
+  "version": "5.5.0",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "mixed_waste",
+      "points": [
+        [
+          470.0,
+          467.0
+        ],
+        [
+          464.0,
+          463.0
+        ],
+        [
+          458.0,
+          463.0
+        ],
+        [
+          447.0,
+          468.0
+        ],
+        [
+          440.0,
+          468.0
+        ],
+        [
+          417.0,
+          486.0
+        ],
+        [
+          421.0,
+          511.0
+        ],
+        [
+          434.0,
+          511.0
+        ],
+        [
+          435.0,
+          506.0
+        ],
+        [
+          449.0,
+          502.0
+        ],
+        [
+          456.0,
+          490.0
+        ],
+        [
+          470.0,
+          490.0
+        ],
+        [
+          473.0,
+          487.0
+        ]
+      ],
+      "group_id": null,
+      "description": "uncertain=false",
+      "shape_type": "polygon",
+      "flags": {
+        "uncertain": false
+      }
+    }
+  ],
+  "imagePath": "scene_03_t217.png",
+  "imageData": null,
+  "imageHeight": 512,
+  "imageWidth": 512
+}
